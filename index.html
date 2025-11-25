@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAYSSIR | Umrah Visa</title>
+  <link rel="stylesheet" href="CSS/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark">
+
+  <!-- ===== Splash Screen ===== -->
+  <div class="splash-screen">
+    <img src="./images/logo.png" alt="TAYSSIR Logo" class="logo" />
+   
+  </div>
+
+  <!-- ===== Main Content ===== -->
+  <div class="page-content">
+    <!-- ===== Navbar ===== -->
+    <header class="navbar">
+      <div class="logo">
+        <img src="./images/logo.png" alt="Tayssir Logo" />
+      </div>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">home</a></li>
+          <li><a href="#about">about</a></li>
+          <li><a href="#contact">contact</a></li>
+        </ul>
+      </nav>
+      <a href="./login.html" class="login-btn">login</a>
+    </header>
+
+    <!-- ===== Hero Section ===== -->
+    <section class="hero" id="home">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <h1>
+          Apply for Your <span class="highlight">Umrah Visa</span><br />
+          Easily and <span class="highlight">Transparently</span>
+        </h1>
+
+        <p>Track your application, manage your family members, and stay updated on your visa status.</p>
+        <button class="hero-btn" onclick="window.location.href='./login.html'">Login</button>
+
+      </div>
+    </section>
+
+    <!-- ===== Why Choose Section ===== -->
+    <section class="why" id="about">
+      <h2>Why Choose Tayssir</h2>
+      <p>We provide a complete solution for your Umrah visa journey</p>
+
+      <div class="cards">
+        <div class="card">
+          <i class="fa-solid fa-passport"></i>
+          <h3>Apply for your Umrah visa online</h3>
+          <p>Simple and streamlined online application process that saves you time and effort.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-users"></i>
+          <h3>Manage applications for family members</h3>
+          <p>Easily add and manage visa applications for your entire family in one place.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-clock"></i>
+          <h3>Track visa status in real time</h3>
+          <p>Stay informed with real-time updates on your visa application progress.</p>
+        </div>
+
+        <div class="card">
+          <i class="fa-solid fa-lock"></i>
+          <h3>Secure data and privacy protection</h3>
+          <p>Your personal information is protected with industry-leading security measures.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Footer ===== -->
+    <footer class="footer" id="contact">
+      <div class="footer-logo">
+        <img src="/images/logo.png" alt="Tayssir Logo" />
+        <p>Making your Umrah visa journey smooth and transparent.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">FAQ</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Contact Information</h4>
+        <p>Email: support@umraconnect.com</p>
+        <p>Phone: +1 (555) 123-4567</p>
+        <p>Hours: 24/7 Support</p>
+      </div>
+    </footer>
+
+    <div class="copyright">
+      © 2025 TAYSSIR. All rights reserved.
+    </div>
+  </div>
+
+  <!-- ===== Script ===== -->
+  <script>
+    window.addEventListener("load", () => {
+      const splash = document.querySelector(".splash-screen");
+      const page = document.querySelector(".page-content");
+
+      setTimeout(() => {
+        splash.style.opacity = "0";
+        setTimeout(() => {
+          splash.style.display = "none";
+          page.style.display = "block";
+        }, 500);
+      }, 2500);
+    });
+  </script>
+  <script src="main.js"></script>
+  <script src="./darkmode.js"></script>
+</body>
+</html>

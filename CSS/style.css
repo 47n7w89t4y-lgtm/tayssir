@@ -1,0 +1,576 @@
+/* ===== Splash Screen ===== */
+.splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #054C4CCC;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  animation: fadeOut 3s ease forwards;
+}
+
+.splash-screen .logo {
+  width: 220px;
+  animation: scaleUp 1.8s ease-in-out;
+}
+
+.subtitle {
+  color: black;
+  font-size: 22px;
+  margin-top: 10px;
+  font-weight: 500;
+  animation: fadeIn 2.5s ease-in-out;
+}
+
+@keyframes fadeOut {
+  0% { opacity: 1; }
+  90% { opacity: 1; }
+  100% { opacity: 0; visibility: hidden; }
+}
+
+@keyframes scaleUp {
+  0% { transform: scale(0.8); opacity: 0; }
+  50% { transform: scale(1.05); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.page-content {
+  display: none;
+}
+
+/* ===== Reset & Base ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background-color: #fff;
+  color: #1e1e1e;
+  overflow-x: hidden;
+}
+
+/* ===== Splash Screen ===== */
+.splash-screen {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #054C4CCC; /* الخلفية الخضراء */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  z-index: 9999;
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+.splash-screen .logo {
+  width: 360px; /* الشعار يكون واضح وكبير */
+  height: auto;
+  margin-bottom: 15px;
+  animation: logoPop 1.2s ease;
+}
+
+
+
+/* ===== Animations ===== */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes logoPop {
+  0% { transform: scale(0.8); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@keyframes textAppear {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+
+
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 60px;
+  background-color: #fff;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar .logo img {
+  width: 120px; /* ← صغّر اللوقو */
+  height: auto;
+  object-fit: contain;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 40px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #000;
+  font-size: 16px;
+  text-transform: lowercase;
+}
+
+.login-btn {
+  background: #054C4CCC;
+  color: white;
+  padding: 8px 25px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color: #054C4CCC;
+}
+/* === Navbar links styling === */
+.nav-links {
+  display: flex !important;
+  gap: 50px !important; /* توسّع الروابط أكثر */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links li a {
+  color: #111 !important; /* لون غامق */
+  font-weight: 600 !important;
+  text-transform: capitalize;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.nav-links li a:hover {
+  color: #0066cc !important;
+  border-bottom: 2px solid #054C4CCC;
+  padding-bottom: 3px;
+}
+
+
+
+/* ===== Hero Section ===== */
+.hero {
+  position: relative;
+  background-image: url("../images/photo_2025-11-06_23-30-45.jpg"); /* ← صورة الكعبة */
+  background-size: cover;
+  background-position: center;
+  height: 85vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  text-align: center;
+}
+
+.hero .overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background:#054C4CCC ; /* شفافية خفيفة */
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 48px;
+  line-height: 1.3;
+  text-align: center;
+  color: #f8f6f6;
+  font-weight: 700;
+}
+
+.hero h1 .highlight {
+  color: #ffffff; /* أبيض */
+}
+
+
+
+.hero-content p {
+  font-size: 1.5rem; /* خلتها أصغر باش يبان الفرق */
+  font-weight: 300;
+  margin-bottom: 2rem;
+}
+
+.hero-btn {
+  background-color: #054C4CCC;
+  border: none;
+  color: white;
+  padding: 12px 40px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.hero-btn:hover {
+  background-color: #054C4CCC;
+}
+
+/* ===== Why Choose Section ===== */
+.why {
+  text-align: center;
+  padding: 80px 10%;
+  background-color: #ffffff;
+}
+
+.why h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #000; /* اللون الأسود */
+}
+
+
+.why p {
+  color: #6b7280;
+  font-size: 16px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* زوج في كل صف */
+  gap: 50px; /* شوية مسافة أكثر بين الكروت */
+  justify-items: center;
+  align-items: stretch;
+  margin-top: 40px;
+  padding: 0 60px; /* توسعة المساحة الأفقية */
+}
+
+.card {
+  background: #fff;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 40px 50px; /* زيادة المسافة داخل الكرت */
+  border-radius: 12px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  width: 100%;
+  max-width: 450px; /* زدت العرض من 300px إلى 450px */
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card i {
+  font-size: 40px;
+  color: #054C4CCC;
+  margin-bottom: 15px;
+}
+
+
+
+
+/* ===== Footer ===== */
+.footer {
+  background-color: #054C4CCC;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  padding: 50px 80px;
+  text-align: left;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 250px;
+  margin: 10px;
+}
+
+.footer-logo img {
+  width: 170px;
+  margin-bottom: 10px;
+}
+
+.footer-logo p {
+  font-size: 14px;
+  color: #ddd;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 5px 0;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #a7ffeb;
+}
+
+.footer-contact h4,
+.footer-links h4 {
+  margin-bottom: 10px;
+  font-size: 16px;
+  color: #fff;
+}
+
+.footer-contact p {
+  font-size: 14px;
+  color: #ddd;
+  margin: 3px 0;
+}
+
+.copyright {
+  background-color: #054C4CCC;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+
+
+
+/* ===== Copyright ===== */
+.copyright {
+  background-color: #054C4CCC;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+}
+/* expanded card container */
+.family-card {
+    background: #ffffff;
+    border: 1px solid #e5e5e5;
+    border-radius: 14px;
+    padding: 15px 18px;
+    margin-bottom: 20px;
+}
+
+/* header */
+.family-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.toggle-btn {
+    font-size: 20px;
+    cursor: pointer;
+    color: #444;
+}
+
+/* expanded area */
+.expand-area {
+    margin-top: 20px;
+    display: block;
+}
+
+.expand-area label {
+    font-size: 14px;
+    color: #444;
+    margin-bottom: 5px;
+    display: block;
+    margin-top: 12px;
+}
+
+.expand-area input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b5b5b5;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+/* 2 columns */
+.two-cols {
+    display: flex;
+    gap: 15px;
+}
+
+.two-cols .col input {
+    width: 100%;
+}
+
+/* buttons */
+.buttons {
+    margin-top: 18px;
+    display: flex;
+    gap: 15px;
+}
+
+.remove {
+    flex: 1;
+    background: #ff3333;
+    color: #fff;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.edit {
+    flex: 1;
+    background: #d6d6d6;
+    color: #555;
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* avatar + name layout */
+.family-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.family-left img {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+}
+
+.member-info .name {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.member-info .member-role {
+    font-size: 14px;
+    color: gray;
+}
+
+/* =========================
+/* ===== DARK MODE — DARKER GREEN (#022f2f) ===== */
+body.dark {
+  background-color: #022f2f;
+  color: #e6eef8;
+}
+
+/* Navbar */
+body.dark .navbar {
+  background-color: #022f2f;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+body.dark .nav-links a {
+  color: #e6eef8 !important;
+}
+
+body.dark .nav-links li a:hover {
+  color: #00ff99 !important;
+  border-bottom: 2px solid #00ff99;
+}
+
+/* Buttons */
+body.dark .login-btn,
+body.dark .hero-btn {
+  background: #014747 !important;
+  color: white;
+}
+
+body.dark .login-btn:hover,
+body.dark .hero-btn:hover {
+  background: #016161 !important;
+}
+
+/* Splash screen */
+body.dark .splash-screen {
+  background-color: #022f2f;
+}
+
+/* Hero section */
+body.dark .hero .overlay {
+  background: rgba(0,0,0,0.55);
+}
+
+body.dark .hero h1 {
+  color: #e6eef8;
+}
+
+body.dark .hero h1 .highlight {
+  color: #0a4b26;
+}
+
+body.dark .hero-content p {
+  color: #c0f0d0;
+}
+
+/* Why section */
+body.dark .why {
+  background-color: #022f2f;
+}
+
+body.dark .why h2 {
+  color: #e6eef8;
+}
+
+body.dark .why p {
+  color: #9aa7bf;
+}
+
+/* Cards */
+body.dark .card {
+  background: #014747;
+  color: #e6eef8;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+body.dark .card i {
+  color: #00ff99;
+}
+
+/* Footer */
+body.dark .footer {
+  background-color: #022f2f;
+}
+
+body.dark .footer-logo p,
+body.dark .footer-contact p,
+body.dark .footer-links a {
+  color: #c0f0d0;
+}
+
+body.dark .footer-links a:hover {
+  color: #00ff99;
+}
+
+body.dark .copyright {
+  background-color: #022f2f;
+  color: #c0f0d0;
+}

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/personal-info.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="sidebar">
+        <img src="./images/logo.png" alt="">
+        <h2>visa request :</h2>
+        <div class="steps">
+            <div class="step">
+                <div class="num">1</div>
+                <h3>personal Information</h3>
+            </div>
+            <div class="step">
+                <div class="num">2</div>
+                <h3>Passport & Travel Information</h3>
+            </div>
+            <div class="step">
+                <div class="num">3</div>
+                <h3>Residence & Dependents Information</h3>
+            </div>
+        </div>
+    </div>
+    <div class="form">
+        <div class="title">
+            <i class="fa-solid fa-arrow-left"></i>
+            <h2>personal Information :</h2>
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="Full name">
+            <select><option>gender</option></select>
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="father’s name">
+            <input type="text" placeholder="Mother's name">
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="Present nationality">
+            <input type="text" placeholder="Previous nationality (optional)">
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="Religion">
+            <input type="text" placeholder="seet">
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="Qualification">
+            <input type="text" placeholder="Profession">
+        </div>
+        <div class="flex">
+            <button>save</button>
+            <button onclick="window.location.href='./index2.html'">contunie</button>
+        </div>
+    </div>
+    <script>
+        const checkboxes = document.querySelectorAll('.gender-check');
+
+checkboxes.forEach((box) => {
+    box.addEventListener('change', () => {
+        if (box.checked) {
+            checkboxes.forEach((other) => {
+                if (other !== box) other.checked = false;
+            });
+        }
+    });
+});
+
+    </script>
+    <script src="./darkmode.js"></script>
+</body>
+</html>

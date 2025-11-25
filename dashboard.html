@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TAYSSIR | Dashboard</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="/CSS/dashboard.css" />
+</head>
+<body>
+  <!-- ===== DASHBOARD SECTION ===== -->
+  <section class="dashboard">
+    <div class="overlay"></div>
+
+    <!-- ===== HEADER فوق الصورة ===== -->
+    <header class="header">
+      <div class="logo">
+        <img src="https://i.ibb.co/mr1GZVXw/photo-2025-10-20-20-08-33-removebg-preview-1.png" alt="TAYSSIR Logo" />
+        <div class="logo-text">
+          <h2>TAYSSIR</h2>
+          <span>Umra Visa</span>
+        </div>
+      </div>
+
+      <div class="icons">
+        <i class="fa-regular fa-user" onclick="window.location.href='./profil.html'"></i>
+       <i id="themeIcon" onclick="toggleTheme()" class="fa-regular fa-moon"></i>
+
+      </div>
+    </header>
+
+    <!-- ===== MAIN CONTENT ===== -->
+    <div class="dashboard-content">
+      <div class="welcome-box">
+        <div class="user-info">
+          <img src="https://cdn-icons-png.flaticon.com/512/4140/4140048.png" alt="User Icon" class="user-icon" />
+          <div class="text">
+            <h3>Hi , bensaada ismahane !</h3>
+            <p>make your visa easy with us</p>
+          </div>
+        </div>
+      </div>
+
+      <h4 class="services-title">SERVICES:</h4>
+
+      <div class="services">
+        <div class="card" >
+          <div class="card-left">
+            <img src="https://i.ibb.co/hxQKmfL0/kaaba.jpg"></a>
+            <div>
+              <h3>Register for umra</h3>
+              <p>start your umra</p>
+            </div>
+          </div>
+          <i class="fa-solid fa-plus"></i>
+        </div>
+
+        <div class="card" onclick=" window.location.href='./visa-status.html'">
+          <div class="card-left">
+            <img src="https://i.ibb.co/SW0RxSP/passport.jpg" ></a>
+            <div>
+              <h3>visa status</h3>
+              <p>check your umra visa status now</p>
+            </div>
+          </div>
+          <i class="fa-solid fa-magnifying-glass"></i>
+        </div>
+      </div>
+      <!-- ===== POPUP CHOOSE USER ===== -->
+<div class="popup" id="chooseUserPopup">
+  <div class="popup-box">
+    <h2>choose user</h2>
+
+    <select id="userSelect">
+      <option>user</option>
+      <option>another user</option>
+    </select>
+
+    <button class="start-btn" onclick="window.location.href='./personalInfo.html'" >start</button>
+  </div>
+</div>
+
+     <footer class="footer">
+  <i class="fa-solid fa-pen"></i>
+  <p>finish your draft</p>
+</footer>
+
+    </div>
+  </section>
+  <script>
+  const popup = document.getElementById("chooseUserPopup");
+  const registerCard = document.querySelector(".card"); // أول card هي register for umra
+
+  registerCard.addEventListener("click", () => {
+    popup.style.display = "flex";
+  });
+
+  document.querySelector(".start-btn").addEventListener("click", () => {
+    popup.style.display = "none";
+  });
+</script>
+<script src="main.js"></script>
+<i class="fa-solid fa-arrow-left" onclick="goBack()"></i>
+<script src="./darkmode.js"></script>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Settings</title>
+    <link rel="stylesheet" href="/CSS/setting.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" 
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- Back Arrow -->
+    <div class="top-back" onclick="history.back()">
+        <i class="fa fa-arrow-left"></i>
+    </div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="top">
+            <img src="./images/logo.png" class="logo">
+        </div>
+
+        <ul class="menu">
+    <li onclick="window.location.href='./profil.html'"><i class="fa-solid fa-user"></i> My Profile</li>
+    <li onclick="window.location.href='./family.html'"><i class="fa-solid fa-users"></i> My Family</li>
+    <li  class="active"  onclick="window.location.href='./setting.html'"><i class="fa-solid fa-gear"></i> Settings</li>
+    <li onclick="window.location.href='./FAQs.html'"><i class="fa-solid fa-circle-question"></i> FAQs</li>
+    <li onclick="window.location.href='./Aboutapp.html'"><i class="fa-solid fa-info-circle"></i> About App</li>
+</ul>
+
+        <button class="logout">log out</button>
+    </aside>
+
+    <!-- Content -->
+    <section class="content">
+        
+        <h2 class="title">Settings</h2>
+
+        <div class="setting-item">
+            <div class="left">
+                <i class="fa fa-lock"></i>
+                <span>change the password</span>
+            </div>
+            <i class="fa fa-arrow-right"></i>
+        </div>
+
+        <div class="setting-item">
+            <div class="left">
+                <i class="fa fa-envelope"></i>
+                <span>change the email</span>
+            </div>
+            <i class="fa fa-arrow-right"></i>
+        </div>
+
+        <div class="setting-item toggle">
+            <div class="left">
+                <i class="fa fa-mobile-alt"></i>
+                <span>Enable Two-Factor Authentication</span>
+            </div>
+
+            <label class="switch">
+                <input type="checkbox" checked>
+                <span class="slider"></span>
+            </label>
+        </div>
+
+        <div class="setting-item">
+            <div class="left">
+                <i class="fa fa-trash"></i>
+                <span>remove the account</span>
+            </div>
+            <i class="fa fa-arrow-right"></i>
+        </div>
+
+        <div class="setting-item">
+            <div class="left">
+                <i class="fa fa-globe"></i>
+                <span>language</span>
+            </div>
+            <i class="fa fa-chevron-down"></i>
+        </div>
+
+    </section>
+
+</div>
+<script src="main.js"></script>
+<i class="fa-solid fa-arrow-left" onclick="goBack()"></i>
+<script src="./darkmode.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>About App</title>
+<link rel="stylesheet" href="./CSS/Aboutapp.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <span class="back-arrow">←</span>
+    <img src="./images/logo.png" class="logo" />
+
+    <ul class="menu">
+    <li onclick="window.location.href='./profil.html'"><i class="fa-solid fa-user"></i> My Profile</li>
+    <li onclick="window.location.href='./family.html'"><i class="fa-solid fa-users"></i> My Family</li>
+    <li onclick="window.location.href='./setting.html'"><i class="fa-solid fa-gear"></i> Settings</li>
+    <li onclick="window.location.href='./FAQs.html'"><i class="fa-solid fa-circle-question"></i> FAQs</li>
+    <li class="active" onclick="window.location.href='./Aboutapp.html'"><i class="fa-solid fa-info-circle"></i> About App</li>
+</ul>
+
+
+    <button class="logout">log out</button>
+</div> 
+
+<!-- PAGE CONTENT -->
+<div class="content">
+
+    <h2>About This Application</h2>
+
+<div class="about-card">
+    <h3>Tayssir — Umra Service Management</h3>
+    <p>
+        Tayssir is a digital platform designed to simplify the process of Umra registration, 
+        family management, and visa tracking. It provides secure access to your personal information 
+        and application status at any time.
+    </p>
+
+    <h3>Main Features</h3>
+    <ul>
+        <li>Register for Umra from anywhere</li>
+        <li>Manage your personal information</li>
+        <li>Add and update family members</li>
+        <li>Track visa status in real-time</li>
+        <li>Secure user data and encrypted communication</li>
+    </ul>
+
+    <h3>Why Tayssir?</h3>
+    <p>
+        The application was developed to help users avoid paperwork, travel between offices,
+        and long waiting times. Everything is available online in a fast, simple and safe way.
+    </p>
+
+    <h3>Technical Information</h3>
+    <p>
+        Version: <b>1.0.0</b><br>
+        Developed by: <b>Tayssir Team</b><br>
+        Release Year: <b>2025</b>
+    </p>
+</div>
+
+
+</div>
+<script src="main.js"></script>
+<i class="fa-solid fa-arrow-left" onclick="goBack()"></i>
+<script src="./darkmode.js"></script>
+</body>
+</html>

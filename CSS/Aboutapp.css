@@ -1,0 +1,162 @@
+/* GENERAL */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    position: relative;
+    min-height: 100vh;
+}
+
+
+/* LAYOUT */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 240px;
+    background: #ffffff;
+    border-right: 1px solid #e1e1e1;
+    padding: 25px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+/* LOGO */
+.sidebar .logo {
+    width: 180px;
+    display: block;
+    margin: 0 auto 20px auto;
+    object-fit: contain;
+}
+
+/* MENU */
+.menu {
+    list-style: none;
+    padding: 0;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 10px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: .2s;
+}
+
+.menu li i {
+    font-size: 18px;
+    color: #054C4CCC
+}
+
+.menu li:hover,
+.menu li.active {
+    background: #e0efec;
+}
+
+.menu li:hover i,
+.menu li.active i {
+    color: #000;
+}
+
+/* LOGOUT BUTTON */
+.logout {
+    width: 100%;
+    background: #d60000;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* CONTENT AREA */
+.content {
+    flex: 1;
+    padding: 35px 50px;
+}
+
+
+/* -------------------------------------------------- */
+/* ===============    FAQs DESIGNS    =============== */
+/* -------------------------------------------------- */
+
+.faq-box {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    cursor: pointer;
+    border: 1px solid #dde5e5;
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    align-items: center;
+}
+
+.faq-answer {
+    padding-top: 10px;
+    color: #444;
+    display: none;
+}
+
+.faq-answer.show {
+    display: block;
+}
+
+.faq-question i {
+    transition: 0.2s;
+}
+
+.faq-question i.rotate {
+    transform: rotate(180deg);
+}
+
+/* -------------------------------------------------- */
+/* ===============    ABOUT APP     ================= */
+/* -------------------------------------------------- */
+
+.about-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 20px;
+    border: 1px solid #dde5e5;
+}
+
+.about-card h3 {
+    margin: 0 0 10px 0;
+}
+
+.about-card p {
+    line-height: 1.5rem;
+    margin: 6px 0;
+}
+
+/* -------------------------------------------------- */
+/* RESPONSIVE (OPTIONAL) */
+/* -------------------------------------------------- */
+@media (max-width: 780px) {
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+    }
+
+    .content {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+}

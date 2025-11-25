@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FAQs</title>
+<link rel="stylesheet" href="./CSS/Aboutapp.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body class="container">
+
+<!-- SIDEBAR -->
+<div class="sidebar">
+    <span class="back-arrow">←</span>
+    <img src="./images/logo.png" class="logo" />
+
+    <ul class="menu">
+    <li onclick="window.location.href='./profil.html'"><i class="fa-solid fa-user"></i> My Profile</li>
+    <li onclick="window.location.href='./family.html'"><i class="fa-solid fa-users"></i> My Family</li>
+    <li onclick="window.location.href='./setting.html'"><i class="fa-solid fa-gear"></i> Settings</li>
+    <li class="active" onclick="window.location.href='./FAQs.html'"><i class="fa-solid fa-circle-question"></i> FAQs</li>
+    <li onclick="window.location.href='./Aboutapp.html'"><i class="fa-solid fa-info-circle"></i> About App</li>
+</ul>
+
+
+    <button class="logout">log out</button>
+</div>
+
+<!-- PAGE CONTENT -->
+<div class="content">
+
+    <h2>Frequently Asked Questions</h2>
+
+<div class="faq-box">
+    <div class="faq-question">
+        <span>How do I register for Umra?</span>
+        <i class="fa-solid fa-angle-down"></i>
+    </div>
+    <div class="faq-answer">
+        You can register by going to “My Profile” and submitting your personal information, passport and required documents.
+    </div>
+</div>
+
+<div class="faq-box">
+    <div class="faq-question">
+        <span>How to add family members?</span>
+        <i class="fa-solid fa-angle-down"></i>
+    </div>
+    <div class="faq-answer">
+        Go to “My Family” and click the (+) button to add a new member. You can also edit or remove them at any time.
+    </div>
+</div>
+
+<div class="faq-box">
+    <div class="faq-question">
+        <span>How can I check my visa status?</span>
+        <i class="fa-solid fa-angle-down"></i>
+    </div>
+    <div class="faq-answer">
+        From “Visa Status” page, enter your passport number and the application number to see the current progress.
+    </div>
+</div>
+
+<div class="faq-box">
+    <div class="faq-question">
+        <span>Can I edit my information later?</span>
+        <i class="fa-solid fa-angle-down"></i>
+    </div>
+    <div class="faq-answer">
+        Yes. You can update your personal information by going to your profile page and clicking “Edit”.
+    </div>
+</div>
+
+<div class="faq-box">
+    <div class="faq-question">
+        <span>What documents are required?</span>
+        <i class="fa-solid fa-angle-down"></i>
+    </div>
+    <div class="faq-answer">
+        A passport copy, national ID, personal picture and proof of residence may be required depending on your profile.
+    </div>
+</div>
+
+<div class="faq-box">
+    <div class="faq-question">
+        <span>Is my data secure?</span>
+        <i class="fa-solid fa-angle-down"></i>
+    </div>
+    <div class="faq-answer">
+        Yes, the application uses encrypted communication and secure servers to protect your personal information.
+    </div>
+</div>
+
+    
+
+</div>
+
+<script>
+document.querySelectorAll(".faq-question").forEach(btn => {
+    btn.addEventListener("click", ()=>{
+        btn.nextElementSibling.classList.toggle("show");
+        btn.querySelector("i").classList.toggle("rotate");
+    });
+});
+</script>
+<script src="main.js"></script>
+<i class="fa-solid fa-arrow-left" onclick="goBack()"></i>
+<script src="./darkmode.js"></script>
+</body>
+</html>

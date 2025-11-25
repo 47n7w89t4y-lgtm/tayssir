@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="/CSS/profil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+
+<div class="container">
+ <div class="top-back" onclick="history.back()">
+    <i class="fa fa-arrow-left"></i>
+</div>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <div class="top">
+            <img src="./images/logo.png" class="logo">
+        </div>
+
+        <ul class="menu">
+    <li class="active"><i class="fa fa-user"></i><span>My Profile</span></li>
+    <li  onclick="window.location.href='./family.html'"><i class="fa fa-users"></i><span>my family</span></li>
+    <li  onclick="window.location.href='./setting.html'"><i class="fa fa-cog"></i><span>Settings</span></li>
+    <li  onclick="window.location.href='./FAQs.html'"><i class="fa fa-question-circle"></i><span>FAQs</span></li>
+    <li  onclick="window.location.href='./Aboutapp.html'"><i class="fa fa-info-circle"></i><span>About App</span></li>
+</ul>
+
+
+        <button class="logout">log out</button>
+    </aside>
+
+    <!-- Profile Content -->
+    <section class="content">
+        
+        <div class="profile-card">
+            <img src="./images/photo-profil.jpg" class="avatar">
+
+            <div class="profile-info">
+                <h2>Bensaada ismahane</h2>
+                <p>bs.ismhane@gmail.com</p>
+            </div>
+        </div>
+
+        <form class="info-form">
+            
+            <label>National ID:</label>
+             <input type="text" value="523928362898522" readonly>
+
+            <label>Phone Number:</label>
+            <input type="text" value="0774589632" readonly>
+
+            <div class="row">
+                <div>
+                    <label>Date of Birth:</label>
+                    <input type="date" value="2005-08-07" readonly>
+
+                </div>
+
+                <div>
+                    <label>Gender:</label>
+                   <input type="text" value="female" readonly>
+                </div>
+            </div>
+
+            <label>Address:</label>
+            <input type="text" value="sba" readonly>
+
+            <button class="edit-btn" id="editBtn" type="button">edit</button>
+
+
+        </form>
+
+    </section>
+
+</div>
+ <script src="/JS/profile.js"></script>
+
+ <script>
+let editMode = false;
+
+function enableEdit() {
+    editMode = true;
+
+    document.querySelector(".profile-info h2").contentEditable = true;
+    document.querySelector(".profile-info p").contentEditable = true;
+
+    document.querySelectorAll(".info-form input").forEach(inp => {
+        inp.removeAttribute("readonly");
+        inp.style.background = "#fff";
+        inp.style.borderColor = "#0E595C";
+    });
+
+    document.getElementById("editBtn").innerText = "save";
+}
+
+function saveData() {
+    editMode = false;
+
+    document.querySelector(".profile-info h2").contentEditable = false;
+    document.querySelector(".profile-info p").contentEditable = false;
+
+    document.querySelectorAll(".info-form input").forEach(inp => {
+        inp.setAttribute("readonly", true);
+        inp.style.background = "#eaeaea";
+        inp.style.borderColor = "#bfbfbf";
+    });
+
+    document.getElementById("editBtn").innerText = "edit";
+}
+
+document.getElementById("editBtn").addEventListener("click", function() {
+    if (!editMode) enableEdit();
+    else saveData();
+});
+</script>
+<script src="main.js"></script>
+<i class="fa-solid fa-arrow-left" onclick="goBack()"></i>
+<script src="./darkmode.js"></script>
+</body>
+</html>

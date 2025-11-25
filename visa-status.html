@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Visa Status</title>
+    <link rel="stylesheet" href="/CSS/visa-status.css">
+</head>
+<body>
+
+    <div class="status-page">
+
+    <div class="back">
+       <span onclick="goBack()">←</span>
+        <h2>personal Information :</h2>
+    </div>
+
+    <div class="table-box">
+        <div class="table-header">
+            <span>Full name</span>
+            <span>id</span>
+            <span>status</span>
+        </div>
+
+        <div class="card" onclick="openVisaPopup('#588624712637', 'rejected')">
+    <span class="name">Ben saada ismahane</span>
+    <span class="id">#588624712637</span>
+    <span class="status rejected">rejected</span>
+    <button class="open">›</button>
+</div>
+
+<div class="card" onclick="openVisaPopup('#588624712637', 'accepted')">
+    <span class="name">Ben saada ismahane</span>
+    <span class="id">#588624712637</span>
+    <span class="status accepted">accepted</span>
+    <button class="open">›</button>
+</div>
+
+
+       
+        <div class="card" onclick="openVisaPopup('#588624712637', 'rejected')">
+    <span class="name">Ben saada ismahane</span>
+    <span class="id">#588624712637</span>
+    <span class="status rejected">rejected</span>
+    <button class="open">›</button>
+</div>
+
+        
+        <div class="card" onclick="openVisaPopup('#588624712637', 'progress')">
+    <span class="name">Ben saada ismahane</span>
+    <span class="id">#588624712637</span>
+    <span class="status progress">progress</span>
+    <button class="open">›</button>
+</div>
+
+</div>
+<div class="popup-overlay" id="visaPopup">
+    <div class="popup-box">
+        <h3>visa number:</h3>
+        <p class="visa-id">#000000000</p>
+
+        <img src="/images/icon-checkù.jpg" class="visa-icon" id="popupIcon">
+
+        <h4 id="visaMessage">your visa is accepted</h4>
+    </div>
+</div>
+
+<script src="./darkmode.js"></script>
+</body>
+<script src="visa-status.js"></script>
+<script src="main.js"></script>
+ <i class="fa-solid fa-arrow-left" onclick="goBack()"></i>
+
+</html>

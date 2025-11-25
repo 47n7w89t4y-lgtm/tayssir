@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./CSS/personal-info.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+<body>
+    <div class="sidebar">
+        <img src="./images/logo.png" alt="">
+        <h2>visa request :</h2>
+        <div class="steps">
+            <div class="step done">
+                <div class="num">1</div>
+                <h3>personal Information</h3>
+            </div>
+            <div class="step done">
+                <div class="num">2</div>
+                <h3>Passport & Travel Information</h3>
+            </div>
+            <div class="step">
+                <div class="num">3</div>
+                <h3>Residence & Dependents Information</h3>
+            </div>
+        </div>
+    </div>
+    <div class="form passport ">
+        <div class="title">
+            <i class="fa-solid fa-arrow-left"></i>
+            <h2>Residence & Dependents Information :</h2>
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="Name of maharm:">
+            <input type="text" placeholder="Relationship:">
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="carries name:">
+            <input type="text" placeholder="destination:">
+        </div>
+        <div class="flex text">
+            <label for="">Dependents traveling in the same passport:</label>
+            <i class="fa-solid fa-plus"></i>
+        </div>
+        <div class="familly">
+            <div class="flex">
+            <input type="text" placeholder="full name">
+            <input type="text" placeholder="date">
+        </div>
+        <div class="flex">
+            <input type="text" placeholder="sex">
+            <input type="text" placeholder="Relationship">
+        </div>
+        </div>
+
+        <div class="flex">
+            <button>save</button>
+            <button class="send">send</button>
+        </div>
+    </div>
+    <!-- Overlay -->
+<div class="overlay" id="overlay">
+    <div class="popup">
+        <h2>Your application <span>#259647796</span><br> 
+has been submitted <br>
+successfully.</h2>
+<img src="./images/icon-checkù.jpg" alt="">
+        <button id="goHome">Go Home</button>
+    </div>
+</div>
+
+   <script>
+    document.querySelector(".fa-plus").addEventListener("click", function () {
+        // create familly block
+        const newFam = document.createElement("div");
+        newFam.classList.add("familly");
+
+        newFam.innerHTML = `
+            <div class="flex">
+            <input type="text" placeholder="full name">
+            <input type="text" placeholder="date">
+        </div>
+
+            
+
+            <div class="flex">
+                <input type="text" placeholder="sex">
+                <input type="text" placeholder="Relationship">
+            </div>
+        `;
+
+        // insert familly under the plus icon
+        document.querySelector(".fa-plus").parentElement.insertAdjacentElement("afterend", newFam);
+    });
+    // When clicking SEND button
+    document.querySelector("button.send").addEventListener("click", function() {
+        document.getElementById("overlay").style.display = "flex";
+    });
+
+    // Go home button
+    document.getElementById("goHome").addEventListener("click", function() {
+        window.location.href = "index.html";
+    });
+   </script>
+<script src="./darkmode.js"></script>
+</body>
+</html>

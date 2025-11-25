@@ -1,0 +1,182 @@
+/* --- Reset --- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* --- Main Container --- */
+.login-container {
+  display: flex;
+  height: 100vh;
+  width: 100%;
+  background-image: url("../images/photo_2025-11-06_23-30-45.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+/* --- Left Side --- */
+.left-side {
+  flex: 4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: 0.6s ease;
+}
+
+/* --- Right Side --- */
+.right-side {
+  flex: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: rgba(255, 255, 255, 0.9);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+  transition: 0.6s ease;
+}
+
+/* 🔹 كي نروحو للـ Register، نخلو الجهة اليمنى شفافة */
+body.register-active .right-side {
+  background-color: transparent;
+}
+
+/* --- Forms --- */
+.form-box {
+  width: 380px;
+  padding: 30px 50px;
+  border-radius: 20px;
+  animation: fade 0.4s ease;
+  background: transparent;
+}
+
+@keyframes fade {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.hidden {
+  display: none;
+}
+
+h2 {
+  text-align: center;
+  color: #054C4CCC;
+  margin-bottom: 20px;
+}
+
+label {
+  font-size: 14px;
+  color: #054C4CCC
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="tel"] {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #054C4CCC;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #054C4CCC
+}
+
+.register-text {
+  text-align: center;
+  font-size: 13px;
+  margin-top: 15px;
+}
+
+.register-text a {
+  color: #054C4CCC;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* Active sides */
+.active-left {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-top-right-radius: 100px;
+  border-bottom-right-radius: 100px;
+}
+
+.active-right {
+  background-color: rgba(255, 255, 255, 0.9);
+  border-top-left-radius: 100px;
+  border-bottom-left-radius: 100px;
+}
+.forgot-text {
+  font-size: 14px;
+  color: #054C4CCC;
+  text-align: center;
+  margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+/* --- Verification form --- */
+.verify-text {
+  text-align: center;
+  font-size: 14px;
+  color: #054C4CCC;
+  margin-bottom: 20px;
+}
+
+.code-inputs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.code-inputs input {
+  width: 40px;
+  height: 45px;
+  text-align: center;
+  font-size: 18px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+}
+
+.timer {
+  text-align: center;
+  font-size: 14px;
+  color: #054C4CCC;
+  margin-bottom: 15px;
+}
+
+
+
+
+
+
+
+
